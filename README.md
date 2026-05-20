@@ -87,7 +87,7 @@ credit-card-approval-predictor/
 
 ---
 
-## 🤖 Models & Methodology
+##  Models & Methodology
 
 - **Train/test split:** 80% / 20% stratified
 - **Preprocessing:** `LabelEncoder` → `StandardScaler` → SMOTE
