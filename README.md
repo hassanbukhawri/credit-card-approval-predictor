@@ -1,4 +1,4 @@
-# 💳 Credit Card Approval Predictor
+#  Credit Card Approval Predictor
 
 A modular machine learning web app that uses **4 classification models with GridSearchCV tuning** to predict credit card application approvals — built with scikit-learn, XGBoost, SMOTE, and Gradio.
 
@@ -10,7 +10,7 @@ A modular machine learning web app that uses **4 classification models with Grid
 
 ---
 
-## 📌 Overview
+##  Overview
 
 This project trains and compares **4 machine learning models** on the [UCI Credit Approval dataset](https://archive.ics.uci.edu/ml/datasets/Credit+Approval). It tackles real-world challenges: missing values, categorical features, class imbalance (SMOTE), and automatic hyperparameter tuning (GridSearchCV). The Gradio frontend provides a pipeline viewer and a client profile form with approval probability gauges.
 
@@ -23,7 +23,7 @@ This project trains and compares **4 machine learning models** on the [UCI Credi
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Clone the repo
 ```bash
@@ -56,7 +56,7 @@ The app opens automatically at `http://127.0.0.1:7860`
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 credit-card-approval-predictor/
@@ -74,7 +74,7 @@ credit-card-approval-predictor/
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 | Property | Detail |
 |---|---|
@@ -96,17 +96,17 @@ credit-card-approval-predictor/
 
 ---
 
-## 🧩 App Features
+##  App Features
 
-- **🔄 Pipeline Viewer** — Visual diagram of the full data pipeline with step-by-step logs and best hyperparameters found by GridSearchCV
-- **👤 Client Profile** — Input applicant details and get approval probability gauges + verdict from all 4 models
-- **📊 Model Metrics** — Accuracy, Precision, Recall, F1, ROC-AUC table and bar chart with 🏆 best-in-class badges
-- **📈 ROC & Confusion** — ROC curves and confusion matrices for all models
-- **📋 Dataset Info** — Feature descriptions and preprocessing details
+- **Pipeline Viewer** — Visual diagram of the full data pipeline with step-by-step logs and best hyperparameters found by GridSearchCV
+- **Client Profile** — Input applicant details and get approval probability gauges + verdict from all 4 models
+- **Model Metrics** — Accuracy, Precision, Recall, F1, ROC-AUC table and bar chart with 🏆 best-in-class badges
+- **ROC & Confusion** — ROC curves and confusion matrices for all models
+- **Dataset Info** — Feature descriptions and preprocessing details
 
 ---
 
-## 📦 Requirements
+##  Requirements
 
 ```
 gradio>=4.0.0
@@ -121,7 +121,7 @@ requests>=2.28.0
 
 ---
 
-## 🛠️ Extending the Project
+##  Extending the Project
 
 - [ ] Add SHAP explainability for individual predictions
 - [ ] Save/load trained models with `joblib`
@@ -131,13 +131,13 @@ requests>=2.28.0
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 - Dataset: [UCI ML Repository — Credit Approval](https://archive.ics.uci.edu/ml/datasets/Credit+Approval)
 - Inspired by the [DataCamp Predicting Credit Card Approvals](https://www.datacamp.com/projects/1908) guided project
